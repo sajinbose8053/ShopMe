@@ -1,0 +1,12 @@
+body{
+    background: #b78282;
+}
+.center_div {
+    padding: 20px;
+  border: 5px outset red;
+  background-color: lightblue;
+  text-align: center;
+}
+p{
+    font: bold;
+}
